@@ -1,5 +1,4 @@
 # Editors
-.vscode/
 .idea/
 
 
@@ -10,7 +9,8 @@ __pycache__/
 __pycache
 .DS_Store
 .git
-.vscode
 
 .env/
 .venv/
+config.bat
+node_modules
